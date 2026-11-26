@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "id": "filtros",
+      "name": "Filtros",
+      "nameEn": "Filters",
+      "iconAsset": "assets/icons/filters.png",
+      "description": "Filtros para vehículos y equipos",
+      "descriptionEn": "Filters for vehicles and equipment",
+      "sortOrder": 1,
+      "productCount": 0,
+      "subcategories": []
+    },
+    {
+      "id": "refrigerantes",
+      "name": "Refrigerantes",
+      "nameEn": "Coolants",
+      "iconAsset": "assets/icons/coolants.png",
+      "description": "Refrigerantes y aditivos",
+      "descriptionEn": "Coolants and additives",
+      "sortOrder": 2,
+      "productCount": 0,
+      "subcategories": []
+    },
+    {
+      "id": "sistema-electrico",
+      "name": "Sistema Eléctrico",
+      "nameEn": "Electrical System",
+      "iconAsset": "assets/icons/electrical.png",
+      "description": "Componentes eléctricos",
+      "descriptionEn": "Electrical components",
+      "sortOrder": 3,
+      "productCount": 0,
+      "subcategories": []
+    },
+    {
+      "id": "mantenimiento",
+      "name": "Mantenimiento",
+      "nameEn": "Maintenance",
+      "iconAsset": "assets/icons/maintenance.png",
+      "description": "Productos de mantenimiento",
+      "descriptionEn": "Maintenance products",
+      "sortOrder": 4,
+      "productCount": 0,
+      "subcategories": []
+    }
+  ],
+  "brands": [
+    {
+      "id": "cummins",
+      "name": "Cummins",
+      "logoUrl": "https://example.com/cummins.png",
+      "description": "Generadores y motores Cummins",
+      "descriptionEn": "Cummins engines and generators",
+      "websiteUrl": "https://cummins.com",
+      "sortOrder": 1,
+      "isFeatured": true
+    },
+    {
+      "id": "caterpillar",
+      "name": "Caterpillar",
+      "logoUrl": "https://example.com/caterpillar.png",
+      "description": "Maquinaria Pesada Caterpillar",
+      "descriptionEn": "Caterpillar Heavy Equipment",
+      "websiteUrl": "https://cat.com",
+      "sortOrder": 2,
+      "isFeatured": true
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1",
+      "name": "Motor Diesel",
+      "nameEn": "Diesel Engine",
+      "description": "Aplicaciones para motores diésel",
+      "descriptionEn": "Applications for diesel engines",
+      "iconAsset": "assets/icons/engine.png",
+      "sortOrder": 1
+    },
+    {
+      "id": "app-2",
+      "name": "Generador",
+      "nameEn": "Generator",
+      "description": "Aplicaciones para generadores",
+      "descriptionEn": "Applications for generators",
+      "iconAsset": "assets/icons/generator.png",
+      "sortOrder": 2
+    }
+  ],
+  "products": []
+}
