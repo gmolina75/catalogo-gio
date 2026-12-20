@@ -1,72 +1,118 @@
-# Inverneg Catálogo Digital
+# Catálogo Digital Inverneg
 
-Aplicación Flutter para catálogo de productos de Inverneg S.A., especializada en filtros, refrigerantes y equipos eléctricos.
+Aplicación Flutter de catálogo de productos para Inverneg (filtros, refrigerantes,
+sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-first*.
 
 ## 📱 Características
 
-- Multiplataforma: Android (API 21+), iOS (13+), Web
-- Arquitectura: Clean Architecture + Riverpod v2
-- Persistencia: sqflite (offline-first con datos seed)
-- Internacionalización: Español e Inglés
-- Búsqueda por código de barras con Mobile Scanner v5
-- Filtros por categoría
+- **Multiplataforma**: Android (API 24+), iOS (13+) y Web. La capa de datos es
+  intercambiable; añadir escritorio requiere `sqflite_common_ffi` (no incluido).
+- **Catálogo real de demo**: 48 productos sembrados en 4 categorías, 6 marcas y
+  4 aplicaciones, con precios, stock, vehículos compatibles y especificaciones.
+- **Arquitectura limpia**: `domain` (entidades + casos de uso) → `data`
+  (repositorio + fuentes de datos) → `presentation` (Riverpod + GoRouter).
+- **Persistencia por plataforma**:
+  - Android/iOS: SQLite con `sqflite`.
+  - Web: fuente de datos en memoria, porque `sqflite` y `path_provider` no
+    existen en el navegador. El arranque es el mismo en todas las plataformas.
+- **Offline-first**: las imágenes del catálogo son assets locales, no requieren
+  red para verse.
+- **Internacionalización** ES/EN con `flutter_localizations` y ARB.
+- **Tema claro/oscuro/automático** e idioma **persistidos** con
+  `shared_preferences`.
+- **Búsqueda** con debounce por nombre/descripción/SKU/código de barras y
+  **escaneo** de códigos con `mobile_scanner` v5.
 
 ## 🏗️ Tecnologías
 
-- Flutter 3.x
-- Riverpod v2 (State Management)
-- Go Router v13 (Navegación con deep linking)
-- sqflite (Base de datos SQLite)
-- Mobile Scanner v5 (Escaneo de códigos de barras)
+| Área | Paquete |
+|---|---|
+| Estado | `flutter_riverpod` v2 |
+| Navegación | `go_router` v13 |
+| Persistencia | `sqflite` (móvil/escritorio), en memoria (web), `shared_preferences` (ajustes) |
+| Modelos | `json_annotation` + `json_serializable` |
+| Escaneo | `mobile_scanner` v5 |
+| Imágenes | `cached_network_image` + assets locales |
 
-## 🚀 Despliegue
+## 🚀 Repositorios
 
-Este proyecto está disponible en GitHub Pages.
+- **Código fuente (privado)**: https://github.com/gmolina75/catalogo-inverneg
+- **Build web (público)**: https://github.com/gmolina75/catalogo-gio
+- **Sitio**: https://catalogo.giancarlomolina.com
 
-### URL del sitio
-https://catalogo.giancarlomolina.com
+## 📦 Estado
 
-## 📦 Estado del Proyecto
+| Comprobación | Resultado |
+|---|---|
+| `flutter analyze` | ✅ 0 issues |
+| `flutter test` | ✅ 71 pruebas |
+| `flutter build web --release` | ✅ |
+| `flutter build apk --debug` | ✅ (release requiere keystore, ver abajo) |
 
-✅ Build web exitoso  
-✅ 42 pruebas pasando  
-✅ 0 errores de análisis  
-✅ 0 warnings  
-⚠️ Android APK pendiente (problema SDK Android)
+> El APK de release requiere un keystore propio: copia
+> `android/key.properties.example` a `android/key.properties` y complétalo. Sin
+> ese archivo el build de release usa la firma *debug* para que
+> `flutter run --release` siga funcionando.
+
+## 🧱 Estructura
+
+```
+lib/
+  core/            # DI, router, tema, ajustes y providers globales
+  features/
+    catalog/
+      data/        # modelos, datasources (sqflite / memoria), repositorio, seed
+      domain/      # entidades y casos de uso
+      presentation/# páginas, providers y widgets del catálogo
+    scanner/       # escaneo de códigos
+    search/        # búsqueda
+    settings/      # idioma, tema, información
+  l10n/            # ARB + localizaciones generadas
+assets/
+  data/seed_catalog.json   # catálogo sembrado
+  images/products/         # imágenes locales de los productos
+  icons/                   # iconos de categorías/aplicaciones
+```
+
+La selección de la fuente de datos es un *conditional export*
+(`catalog_data_source_factory.dart`): `dart:io` nunca entra en el grafo del
+build web.
 
 ## 🔧 Desarrollo
 
-### Requisitos
-
-- Flutter 3.19+
-- Dart SDK 3.13.0+
-- Android Studio/IntelliJ IDEA (para Android/iOS)
-
-### Instalación
-
 ```bash
-git clone https://github.com/gmolina75/catalogo-gio.git
-cd catalogo-gio
 flutter pub get
-flutter build web
-```
-
-### Ejecutar pruebas
-
-```bash
-flutter test
-```
-
-### Análisis estático
-
-```bash
+flutter gen-l10n        # tras editar lib/l10n/*.arb
 flutter analyze
+flutter test
+flutter run -d chrome
+flutter run -d android
+flutter build web --release
+flutter build apk --release
 ```
+
+Requisitos: Flutter 3.24+ (probado con 3.47.2 / Dart 3.13.2).
+
+### Regenerar modelos JSON
+
+```bash
+dart run build_runner build --delete-conflicting-outputs
+```
+
+### Añadir productos
+
+Edita `assets/data/seed_catalog.json` (mismas claves que `ProductModel`) y
+coloca la imagen en `assets/images/products/`. La lista de assets de
+`pubspec.yaml` incluye esa carpeta explícitamente. El seed es idempotente: se
+puede llamar en cada arranque sin duplicar filas.
+
+## ⚠️ Limitaciones conocidas
+
+- El catálogo web es de solo lectura y se recarga desde el seed en cada visita
+  (no hay base de datos en el navegador).
+- El escáner necesita cámara real; en web depende del navegador y de HTTPS.
+- Los datos son de demo; no hay integración con un backend/ERP.
 
 ## 📄 Licencia
 
-Este proyecto es propiedad de Inverneg S.A.
-
-## 👤 Autor
-
-Giancarlo Molina - desarrollo Flutter
+Este proyecto es propiedad del desarrollador.

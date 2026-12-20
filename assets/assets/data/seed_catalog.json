@@ -5,10 +5,10 @@
       "name": "Filtros",
       "nameEn": "Filters",
       "iconAsset": "assets/icons/filters.png",
-      "description": "Filtros para vehículos y equipos",
-      "descriptionEn": "Filters for vehicles and equipment",
+      "description": "Filtros de aceite, combustible, aire e hidráulicos para vehículos y equipos",
+      "descriptionEn": "Oil, fuel, air and hydraulic filters for vehicles and equipment",
       "sortOrder": 1,
-      "productCount": 0,
+      "productCount": 12,
       "subcategories": []
     },
     {
@@ -16,10 +16,10 @@
       "name": "Refrigerantes",
       "nameEn": "Coolants",
       "iconAsset": "assets/icons/coolants.png",
-      "description": "Refrigerantes y aditivos",
-      "descriptionEn": "Coolants and additives",
+      "description": "Refrigerantes, anticongelantes y aditivos para sistemas de enfriamiento",
+      "descriptionEn": "Coolants, antifreeze and additives for cooling systems",
       "sortOrder": 2,
-      "productCount": 0,
+      "productCount": 12,
       "subcategories": []
     },
     {
@@ -27,10 +27,10 @@
       "name": "Sistema Eléctrico",
       "nameEn": "Electrical System",
       "iconAsset": "assets/icons/electrical.png",
-      "description": "Componentes eléctricos",
-      "descriptionEn": "Electrical components",
+      "description": "Alternadores, arrancadores, baterías y sensores para motores y generadores",
+      "descriptionEn": "Alternators, starters, batteries and sensors for engines and generators",
       "sortOrder": 3,
-      "productCount": 0,
+      "productCount": 12,
       "subcategories": []
     },
     {
@@ -38,10 +38,10 @@
       "name": "Mantenimiento",
       "nameEn": "Maintenance",
       "iconAsset": "assets/icons/maintenance.png",
-      "description": "Productos de mantenimiento",
-      "descriptionEn": "Maintenance products",
+      "description": "Kits de servicio, correas, mangueras y lubricantes para mantenimiento preventivo",
+      "descriptionEn": "Service kits, belts, hoses and lubricants for preventive maintenance",
       "sortOrder": 4,
-      "productCount": 0,
+      "productCount": 12,
       "subcategories": []
     }
   ],
@@ -49,9 +49,9 @@
     {
       "id": "cummins",
       "name": "Cummins",
-      "logoUrl": "https://example.com/cummins.png",
-      "description": "Generadores y motores Cummins",
-      "descriptionEn": "Cummins engines and generators",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Motores diésel y grupos electrógenos para transporte, minería y generación",
+      "descriptionEn": "Diesel engines and generator sets for transport, mining and power generation",
       "websiteUrl": "https://cummins.com",
       "sortOrder": 1,
       "isFeatured": true
@@ -59,12 +59,52 @@
     {
       "id": "caterpillar",
       "name": "Caterpillar",
-      "logoUrl": "https://example.com/caterpillar.png",
-      "description": "Maquinaria Pesada Caterpillar",
-      "descriptionEn": "Caterpillar Heavy Equipment",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Maquinaria pesada, repuestos y componentes originales Cat",
+      "descriptionEn": "Heavy machinery, parts and genuine Cat components",
       "websiteUrl": "https://cat.com",
       "sortOrder": 2,
       "isFeatured": true
+    },
+    {
+      "id": "donaldson",
+      "name": "Donaldson",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Filtración industrial y móvil para motores, hidráulica y aire comprimido",
+      "descriptionEn": "Industrial and mobile filtration for engines, hydraulics and compressed air",
+      "websiteUrl": "https://donaldson.com",
+      "sortOrder": 3,
+      "isFeatured": true
+    },
+    {
+      "id": "fleetguard",
+      "name": "Fleetguard",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Filtros y refrigerantes de servicio pesado para flotas y maquinaria",
+      "descriptionEn": "Heavy-duty filters and coolants for fleets and machinery",
+      "websiteUrl": "https://fleetguard.com",
+      "sortOrder": 4,
+      "isFeatured": true
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Componentes eléctricos, inyección diésel y sistemas de arranque",
+      "descriptionEn": "Electrical components, diesel injection and starting systems",
+      "websiteUrl": "https://bosch.com",
+      "sortOrder": 5,
+      "isFeatured": false
+    },
+    {
+      "id": "valvoline",
+      "name": "Valvoline",
+      "logoUrl": "assets/images/products/general.png",
+      "description": "Lubricantes, grasas y refrigerantes para motores y maquinaria",
+      "descriptionEn": "Lubricants, greases and coolants for engines and machinery",
+      "websiteUrl": "https://valvoline.com",
+      "sortOrder": 6,
+      "isFeatured": false
     }
   ],
   "applications": [
@@ -72,8 +112,8 @@
       "id": "app-1",
       "name": "Motor Diesel",
       "nameEn": "Diesel Engine",
-      "description": "Aplicaciones para motores diésel",
-      "descriptionEn": "Applications for diesel engines",
+      "description": "Motores diésel de camiones, pick-ups y equipos industriales",
+      "descriptionEn": "Diesel engines for trucks, pick-ups and industrial equipment",
       "iconAsset": "assets/icons/engine.png",
       "sortOrder": 1
     },
@@ -81,11 +121,1698 @@
       "id": "app-2",
       "name": "Generador",
       "nameEn": "Generator",
-      "description": "Aplicaciones para generadores",
-      "descriptionEn": "Applications for generators",
+      "description": "Grupos electrógenos de respaldo y generación continua",
+      "descriptionEn": "Standby and prime power generator sets",
       "iconAsset": "assets/icons/generator.png",
       "sortOrder": 2
+    },
+    {
+      "id": "app-3",
+      "name": "Maquinaria Pesada",
+      "nameEn": "Heavy Machinery",
+      "description": "Excavadoras, cargadores y equipos de movimiento de tierras",
+      "descriptionEn": "Excavators, loaders and earthmoving equipment",
+      "iconAsset": "assets/icons/maintenance.png",
+      "sortOrder": 3
+    },
+    {
+      "id": "app-4",
+      "name": "Vehículo Liviano",
+      "nameEn": "Light Vehicle",
+      "description": "Pick-ups, furgones y vehículos utilitarios de trabajo",
+      "descriptionEn": "Pick-ups, vans and light commercial work vehicles",
+      "iconAsset": "assets/icons/filters.png",
+      "sortOrder": 4
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "prod-001",
+      "sku": "INV-FIL-001",
+      "barcode": "7501000000017",
+      "name": "Filtro de aceite Fleetguard LF9080 para Cummins ISX",
+      "nameEn": "Fleetguard LF9080 Oil Filter for Cummins ISX",
+      "description": "Filtro de aceite de flujo completo con media sintética de alta eficiencia para motores diésel Cummins ISX y QSX. Diseñado para intervalos extendidos de 500 horas.",
+      "descriptionEn": "Full-flow lube filter with high-efficiency synthetic media for Cummins ISX and QSX diesel engines. Built for extended 500-hour drain intervals.",
+      "categoryId": "filtros",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-1",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 24.99,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 42
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSX 15",
+        "Freightliner Cascadia 125",
+        "Kenworth T680"
+      ],
+      "specificationsJson": "{\"Material\": \"Media sintética\", \"Altura\": \"262 mm\", \"Diámetro\": \"93 mm\", \"Rosca\": \"M27 x 2.0\"}",
+      "lastUpdated": "2026-10-14T13:10:00.000Z",
+      "sortOrder": 1
+    },
+    {
+      "id": "prod-002",
+      "sku": "INV-FIL-002",
+      "barcode": "7501000000018",
+      "name": "Separador de combustible Fleetguard FS1000 con drenaje",
+      "nameEn": "Fleetguard FS1000 Fuel Water Separator with Drain",
+      "description": "Separador de agua y combustible con bowl transparente y válvula de drenaje para sistemas de inyección common rail. Retiene partículas de hasta 10 micras.",
+      "descriptionEn": "Fuel water separator with clear bowl and drain valve for common rail injection systems. Captures particles down to 10 microns.",
+      "categoryId": "filtros",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-1",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 38.5,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 6
+      },
+      "compatibleVehicles": [
+        "Cummins QSB 6.7",
+        "Generador Onan 12 kW",
+        "Retroexcavadora Case 580N"
+      ],
+      "specificationsJson": "{\"Altura\": \"219 mm\", \"Diámetro\": \"81 mm\", \"Rosca\": \"7/8-14 UNF\", \"Eficiencia\": \"98 %\"}",
+      "lastUpdated": "2026-12-02T17:05:00.000Z",
+      "sortOrder": 2
+    },
+    {
+      "id": "prod-003",
+      "sku": "INV-FIL-003",
+      "barcode": "7501000000019",
+      "name": "Filtro de aceite Donaldson P550777 para maquinaria pesada",
+      "nameEn": "Donaldson P550777 Oil Filter for Heavy Equipment",
+      "description": "Filtro de aceite con papel plisado de alto rendimiento y válvula antirretorno. Compatible con motores de excavadoras y cargadores de obra.",
+      "descriptionEn": "High-output pleated paper oil filter with anti-drain-back valve. Fits excavator and wheel loader engines.",
+      "categoryId": "filtros",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 19.75,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 120
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Komatsu PC200-8",
+        "John Deere 310J"
+      ],
+      "specificationsJson": "{\"Material\": \"Papel plisado\", \"Altura\": \"145 mm\", \"Diámetro\": \"93 mm\", \"Rosca\": \"3/4-16 UNF\"}",
+      "lastUpdated": "2026-09-19T16:25:00.000Z",
+      "sortOrder": 3
+    },
+    {
+      "id": "prod-004",
+      "sku": "INV-FIL-004",
+      "barcode": "7501000000020",
+      "name": "Filtro de combustible Caterpillar 1R-0750 de 2 micras",
+      "nameEn": "Caterpillar 1R-0750 2-Micron Fuel Filter",
+      "description": "Filtro de combustible de alta eficiencia con media de fibra de vidrio para proteger inyectores y bomba de alta presión. Retención de 2 micras absolutas.",
+      "descriptionEn": "High-efficiency fuel filter with glass fiber media protecting injectors and the high-pressure pump. Absolute 2-micron retention.",
+      "categoryId": "filtros",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 42.0,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 64
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 336D",
+        "Caterpillar 950H"
+      ],
+      "specificationsJson": "{\"Material\": \"Fibra de vidrio\", \"Altura\": \"233 mm\", \"Diámetro\": \"76 mm\", \"Rosca\": \"1-14 UNS\"}",
+      "lastUpdated": "2026-11-13T09:45:00.000Z",
+      "sortOrder": 4
+    },
+    {
+      "id": "prod-005",
+      "sku": "INV-FIL-005",
+      "barcode": "7501000000021",
+      "name": "Filtro de aire primario Donaldson P828889",
+      "nameEn": "Donaldson P828889 Primary Air Filter",
+      "description": "Filtro de aire primario de celulosa con empaque de poliuretano para equipos de movimiento de tierras. Recomendado para ambientes con alto polvo.",
+      "descriptionEn": "Primary cellulose air filter with polyurethane gasket for earthmoving equipment. Recommended for high-dust environments.",
+      "categoryId": "filtros",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-3",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 68.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Volvo EC210B",
+        "Doosan DX225LC"
+      ],
+      "specificationsJson": "{\"Material\": \"Celulosa\", \"Altura\": \"305 mm\", \"Diámetro exterior\": \"210 mm\", \"Diámetro interior\": \"105 mm\"}",
+      "lastUpdated": "2026-08-27T14:40:00.000Z",
+      "sortOrder": 5
+    },
+    {
+      "id": "prod-006",
+      "sku": "INV-FIL-006",
+      "barcode": "7501000000022",
+      "name": "Filtro de aire Cummins 3941310 para motores QSL 9",
+      "nameEn": "Cummins 3941310 Air Filter for QSL 9 Engines",
+      "description": "Elemento filtrante de admisión con papel plisado y malla metálica de refuerzo. Diseñado para motores Cummins QSL 9 en aplicaciones industriales.",
+      "descriptionEn": "Intake filter element with pleated paper and metal reinforcement mesh. Designed for Cummins QSL 9 engines in industrial applications.",
+      "categoryId": "filtros",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-1",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 54.6,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 28
+      },
+      "compatibleVehicles": [
+        "Cummins QSL 9",
+        "Generador Cummins C150 D6",
+        "Hyundai R210LC-9"
+      ],
+      "specificationsJson": "{\"Material\": \"Papel plisado\", \"Altura\": \"330 mm\", \"Diámetro exterior\": \"234 mm\", \"Diámetro interior\": \"120 mm\"}",
+      "lastUpdated": "2026-10-23T10:35:00.000Z",
+      "sortOrder": 6
+    },
+    {
+      "id": "prod-007",
+      "sku": "INV-FIL-007",
+      "barcode": "7501000000023",
+      "name": "Filtro hidráulico Donaldson P179342 de retorno",
+      "nameEn": "Donaldson P179342 Hydraulic Return Filter",
+      "description": "Filtro de retorno hidráulico con malla de acero inoxidable de 10 micras. Protege bombas y válvulas de la contaminación del circuito.",
+      "descriptionEn": "Hydraulic return filter with 10-micron stainless steel mesh. Protects pumps and valves from circuit contamination.",
+      "categoryId": "filtros",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/hidraulico.png"
+      ],
+      "price": {
+        "amount": 45.2,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 4
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Komatsu PC300-8",
+        "JCB JS220"
+      ],
+      "specificationsJson": "{\"Material\": \"Acero inoxidable\", \"Altura\": \"180 mm\", \"Diámetro\": \"60 mm\", \"Micraje\": \"10 micras\"}",
+      "lastUpdated": "2026-12-11T10:00:00.000Z",
+      "sortOrder": 7
+    },
+    {
+      "id": "prod-008",
+      "sku": "INV-FIL-008",
+      "barcode": "7501000000024",
+      "name": "Filtro hidráulico Fleetguard HF6177 de succión",
+      "nameEn": "Fleetguard HF6177 Suction Hydraulic Filter",
+      "description": "Filtro de succión hidráulica con media de malla metálica de 25 micras. Diseñado para tanques hidráulicos de maquinaria pesada.",
+      "descriptionEn": "Suction hydraulic filter with 25-micron metal mesh media. Designed for hydraulic tanks on heavy machinery.",
+      "categoryId": "filtros",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/hidraulico.png"
+      ],
+      "price": {
+        "amount": 52.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 36
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Volvo EC210B",
+        "Doosan DX225LC"
+      ],
+      "specificationsJson": "{\"Material\": \"Malla de acero\", \"Altura\": \"210 mm\", \"Diámetro\": \"75 mm\", \"Micraje\": \"25 micras\"}",
+      "lastUpdated": "2026-10-02T08:50:00.000Z",
+      "sortOrder": 8
+    },
+    {
+      "id": "prod-009",
+      "sku": "INV-FIL-009",
+      "barcode": "7501000000025",
+      "name": "Filtro de transmisión Caterpillar 1G-8878",
+      "nameEn": "Caterpillar 1G-8878 Transmission Filter",
+      "description": "Filtro de transmisión para cajas powershift con media de papel de alta capacidad. Retiene partículas metálicas del aceite de transmisión.",
+      "descriptionEn": "Powershift transmission filter with high-capacity paper media. Traps metallic particles from transmission oil.",
+      "categoryId": "filtros",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 61.3,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "outOfStock",
+        "quantity": null
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 950H",
+        "Caterpillar 336D"
+      ],
+      "specificationsJson": "{\"Material\": \"Papel plisado\", \"Altura\": \"152 mm\", \"Diámetro\": \"96 mm\", \"Rosca\": \"M24 x 1.5\"}",
+      "lastUpdated": "2026-11-24T12:30:00.000Z",
+      "sortOrder": 9
+    },
+    {
+      "id": "prod-010",
+      "sku": "INV-FIL-010",
+      "barcode": "7501000000026",
+      "name": "Filtro de combustible Bosch 0 450 905 902",
+      "nameEn": "Bosch 0 450 905 902 Fuel Filter",
+      "description": "Filtro de combustible de línea para motores diésel de camioneta y equipo liviano. Media de papel plegado con separador de agua incorporado.",
+      "descriptionEn": "In-line fuel filter for light-truck and utility diesel engines. Pleated paper media with built-in water separator.",
+      "categoryId": "filtros",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-4",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 13.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 95
+      },
+      "compatibleVehicles": [
+        "Chevrolet NPR 2.8",
+        "Toyota Hilux 2.4 D-4D",
+        "Nissan Frontier 2.5"
+      ],
+      "specificationsJson": "{\"Material\": \"Papel plisado\", \"Altura\": \"148 mm\", \"Diámetro\": \"80 mm\", \"Conexión\": \"8 mm\"}",
+      "lastUpdated": "2026-09-08T11:05:00.000Z",
+      "sortOrder": 10
+    },
+    {
+      "id": "prod-011",
+      "sku": "INV-FIL-011",
+      "barcode": "7501000000027",
+      "name": "Filtro de aceite Bosch 0 451 103 343",
+      "nameEn": "Bosch 0 451 103 343 Oil Filter",
+      "description": "Filtro de aceite de rosca con válvula de derivación calibrada. Ideal para mantenimiento de pick-ups y vehículos utilitarios diésel.",
+      "descriptionEn": "Spin-on oil filter with calibrated bypass valve. Ideal for servicing diesel pick-ups and utility vehicles.",
+      "categoryId": "filtros",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 9.45,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 8
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.4",
+        "Mitsubishi L200 2.4",
+        "Isuzu D-Max 2.5"
+      ],
+      "specificationsJson": "{\"Material\": \"Papel plisado\", \"Altura\": \"96 mm\", \"Diámetro\": \"76 mm\", \"Rosca\": \"3/4-16 UNF\"}",
+      "lastUpdated": "2026-11-04T15:20:00.000Z",
+      "sortOrder": 11
+    },
+    {
+      "id": "prod-012",
+      "sku": "INV-FIL-012",
+      "barcode": "7501000000028",
+      "name": "Filtro de aire secundario Donaldson P822768",
+      "nameEn": "Donaldson P822768 Secondary Air Filter",
+      "description": "Filtro de seguridad secundario que se instala tras el elemento primario. Aporta respaldo de filtración ante fallas del filtro principal.",
+      "descriptionEn": "Secondary safety filter installed behind the primary element. Provides filtration backup if the main filter fails.",
+      "categoryId": "filtros",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/filtros.png"
+      ],
+      "price": {
+        "amount": 39.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "outOfStock",
+        "quantity": null
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Hyundai R210LC-9",
+        "Komatsu PC200-8"
+      ],
+      "specificationsJson": "{\"Material\": \"Celulosa\", \"Altura\": \"290 mm\", \"Diámetro exterior\": \"198 mm\", \"Diámetro interior\": \"112 mm\"}",
+      "lastUpdated": "2026-08-12T09:15:00.000Z",
+      "sortOrder": 12
+    },
+    {
+      "id": "prod-013",
+      "sku": "INV-REF-001",
+      "barcode": "7501000000029",
+      "name": "Refrigerante Valvoline Zerex G05 concentrado 3.78 L",
+      "nameEn": "Valvoline Zerex G05 Concentrate 3.78 L",
+      "description": "Refrigerante concentrado a base de etilenglicol con inhibidores híbridos para motores diésel y gasolina. Protege contra cavitación y corrosión por 5 años.",
+      "descriptionEn": "Ethylene glycol concentrate with hybrid inhibitors for diesel and gasoline engines. Protects against cavitation and corrosion for 5 years.",
+      "categoryId": "refrigerantes",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-1",
+        "app-2",
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 22.5,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 88
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Freightliner M2 106",
+        "Generador Cummins C100 D6"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Concentrado\", \"Volumen\": \"3.78 L\", \"Base\": \"Etilenglicol\", \"Punto de congelación\": \"-37 °C\"}",
+      "lastUpdated": "2026-10-14T13:10:00.000Z",
+      "sortOrder": 13
+    },
+    {
+      "id": "prod-014",
+      "sku": "INV-REF-002",
+      "barcode": "7501000000030",
+      "name": "Refrigerante Valvoline Zerex Extended Life 50/50 3.78 L",
+      "nameEn": "Valvoline Zerex Extended Life 50/50 3.78 L",
+      "description": "Refrigerante premezclado listo para usar con tecnología de ácidos orgánicos. Compatible con aluminio, cobre y fundición.",
+      "descriptionEn": "Ready-to-use premixed coolant with organic acid technology. Compatible with aluminum, copper and cast iron.",
+      "categoryId": "refrigerantes",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-4",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 18.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 7
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.4",
+        "Chevrolet NPR 2.8",
+        "Ford Ranger 3.2"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Premezclado 50/50\", \"Volumen\": \"3.78 L\", \"Color\": \"Amarillo\", \"Vida útil\": \"5 años\"}",
+      "lastUpdated": "2026-12-02T17:05:00.000Z",
+      "sortOrder": 14
+    },
+    {
+      "id": "prod-015",
+      "sku": "INV-REF-003",
+      "barcode": "7501000000031",
+      "name": "Refrigerante Valvoline Zerex HD Extended Life 18.9 L",
+      "nameEn": "Valvoline Zerex HD Extended Life 18.9 L",
+      "description": "Refrigerante de servicio pesado concentrado para flotas y maquinaria. Formulación libre de nitritos, boratos y silicatos.",
+      "descriptionEn": "Heavy-duty concentrated coolant for fleets and machinery. Nitrite, borate and silicate-free formulation.",
+      "categoryId": "refrigerantes",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-1",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 118.5,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Komatsu PC300-8",
+        "Cummins QSX 15"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Concentrado\", \"Volumen\": \"18.9 L\", \"Base\": \"Etilenglicol\", \"Aditivos\": \"Libre de nitritos\"}",
+      "lastUpdated": "2026-09-19T16:25:00.000Z",
+      "sortOrder": 15
+    },
+    {
+      "id": "prod-016",
+      "sku": "INV-REF-004",
+      "barcode": "7501000000032",
+      "name": "Refrigerante Valvoline Zerex Asian Blue 50/50 3.78 L",
+      "nameEn": "Valvoline Zerex Asian Blue 50/50 3.78 L",
+      "description": "Refrigerante premezclado de fórmula azul para vehículos asiáticos. Protege sistemas de aluminio y sellos de larga duración.",
+      "descriptionEn": "Blue premixed coolant for Asian vehicles. Protects aluminum systems and long-life seals.",
+      "categoryId": "refrigerantes",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 19.95,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 54
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.7",
+        "Mitsubishi Montero 3.2",
+        "Nissan Frontier 2.5"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Premezclado 50/50\", \"Volumen\": \"3.78 L\", \"Color\": \"Azul\", \"Base\": \"Etilenglicol\"}",
+      "lastUpdated": "2026-11-13T09:45:00.000Z",
+      "sortOrder": 16
+    },
+    {
+      "id": "prod-017",
+      "sku": "INV-REF-005",
+      "barcode": "7501000000033",
+      "name": "Refrigerante Fleetguard ES Compleat EG concentrado 3.78 L",
+      "nameEn": "Fleetguard ES Compleat EG Concentrate 3.78 L",
+      "description": "Refrigerante de etilenglicol con aditivos SCA para motores diésel de servicio pesado. Intervalo de cambio de hasta 6000 horas con filtro de refrigerante.",
+      "descriptionEn": "Ethylene glycol coolant with SCA additives for heavy-duty diesel engines. Up to 6000-hour drain interval with a coolant filter.",
+      "categoryId": "refrigerantes",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-1",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 34.8,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 60
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSB 6.7",
+        "Generador Onan 12 kW"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Concentrado\", \"Volumen\": \"3.78 L\", \"Aditivos\": \"SCA\", \"Intervalo\": \"6000 h\"}",
+      "lastUpdated": "2026-08-27T14:40:00.000Z",
+      "sortOrder": 17
+    },
+    {
+      "id": "prod-018",
+      "sku": "INV-REF-006",
+      "barcode": "7501000000034",
+      "name": "Refrigerante Fleetguard ES Compleat PG 50/50 3.78 L",
+      "nameEn": "Fleetguard ES Compleat PG 50/50 3.78 L",
+      "description": "Refrigerante premezclado a base de propilenglicol, de baja toxicidad. Recomendado para equipos que operan cerca de fuentes de agua.",
+      "descriptionEn": "Premixed propylene glycol coolant with low toxicity. Recommended for equipment operating near water sources.",
+      "categoryId": "refrigerantes",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-4",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 28.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 5
+      },
+      "compatibleVehicles": [
+        "Ford Ranger 3.2",
+        "Generador Cummins C150 D6",
+        "Toyota Land Cruiser 4.5"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Premezclado 50/50\", \"Volumen\": \"3.78 L\", \"Base\": \"Propilenglicol\", \"Punto de congelación\": \"-34 °C\"}",
+      "lastUpdated": "2026-10-23T10:35:00.000Z",
+      "sortOrder": 18
+    },
+    {
+      "id": "prod-019",
+      "sku": "INV-REF-007",
+      "barcode": "7501000000035",
+      "name": "Refrigerante Fleetguard Compleat OAT Extended Life 3.78 L",
+      "nameEn": "Fleetguard Compleat OAT Extended Life 3.78 L",
+      "description": "Refrigerante OAT premezclado con protección extendida para motores modernos. Compatible con sellos de elastómero y aleaciones de aluminio.",
+      "descriptionEn": "Premixed OAT coolant with extended protection for modern engines. Compatible with elastomer seals and aluminum alloys.",
+      "categoryId": "refrigerantes",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 41.2,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 44
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Volvo EC210B",
+        "Cummins QSL 9"
+      ],
+      "specificationsJson": "{\"Tipo\": \"OAT premezclado\", \"Volumen\": \"3.78 L\", \"Color\": \"Naranja\", \"Vida útil\": \"8 años\"}",
+      "lastUpdated": "2026-12-11T10:00:00.000Z",
+      "sortOrder": 19
+    },
+    {
+      "id": "prod-020",
+      "sku": "INV-REF-008",
+      "barcode": "7501000000036",
+      "name": "Filtro de refrigerante Cummins 3315116 con SCA",
+      "nameEn": "Cummins 3315116 Coolant Filter with SCA",
+      "description": "Filtro de refrigerante que libera aditivos SCA de forma controlada. Mantiene la protección anticavitación del sistema de enfriamiento.",
+      "descriptionEn": "Coolant filter that releases SCA additives in a controlled way. Maintains anti-cavitation protection in the cooling system.",
+      "categoryId": "refrigerantes",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-1",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 16.7,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 130
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSX 15",
+        "Generador Cummins C200 D6"
+      ],
+      "specificationsJson": "{\"Material\": \"Celulosa\", \"Altura\": \"150 mm\", \"Diámetro\": \"93 mm\", \"Rosca\": \"11/16-16 UN\"}",
+      "lastUpdated": "2026-10-02T08:50:00.000Z",
+      "sortOrder": 20
+    },
+    {
+      "id": "prod-021",
+      "sku": "INV-REF-009",
+      "barcode": "7501000000037",
+      "name": "Refrigerante Cummins HD Extended Life 50/50 20 L",
+      "nameEn": "Cummins HD Extended Life Coolant 50/50 20 L",
+      "description": "Refrigerante de larga duración premezclado para motores Cummins de generación y minería. Envase de 20 litros para servicio de flota.",
+      "descriptionEn": "Long-life premixed coolant for Cummins generator and mining engines. 20-liter pail for fleet service.",
+      "categoryId": "refrigerantes",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-2",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 58.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "outOfStock",
+        "quantity": null
+      },
+      "compatibleVehicles": [
+        "Generador Cummins C150 D6",
+        "Caterpillar 950H",
+        "Hyundai R210LC-9"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Premezclado 50/50\", \"Volumen\": \"20 L\", \"Base\": \"Etilenglicol\", \"Vida útil\": \"6 años\"}",
+      "lastUpdated": "2026-11-24T12:30:00.000Z",
+      "sortOrder": 21
+    },
+    {
+      "id": "prod-022",
+      "sku": "INV-REF-010",
+      "barcode": "7501000000038",
+      "name": "Refrigerante Caterpillar DEAC concentrado 3.78 L",
+      "nameEn": "Caterpillar DEAC Concentrate 3.78 L",
+      "description": "Refrigerante concentrado con aditivos complementarios para motores diésel Caterpillar. Requiere dilución 1:1 con agua desmineralizada.",
+      "descriptionEn": "Concentrated coolant with supplemental additives for Caterpillar diesel engines. Requires 1:1 dilution with demineralized water.",
+      "categoryId": "refrigerantes",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 26.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 72
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 336D",
+        "Caterpillar 950H"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Concentrado DEAC\", \"Volumen\": \"3.78 L\", \"Aditivos\": \"SCA\", \"Dilución\": \"1:1\"}",
+      "lastUpdated": "2026-09-08T11:05:00.000Z",
+      "sortOrder": 22
+    },
+    {
+      "id": "prod-023",
+      "sku": "INV-REF-011",
+      "barcode": "7501000000039",
+      "name": "Refrigerante Caterpillar Cat ELC premezclado 9.5 L",
+      "nameEn": "Caterpillar Cat ELC Premixed 9.5 L",
+      "description": "Refrigerante ELC listo para usar con vida útil extendida de 6 años. Formulado para excavadoras, cargadores y grupos electrógenos Cat.",
+      "descriptionEn": "Ready-to-use ELC coolant with a 6-year extended life. Formulated for Cat excavators, loaders and generator sets.",
+      "categoryId": "refrigerantes",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 44.75,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Caterpillar 950H",
+        "Generador Caterpillar C9"
+      ],
+      "specificationsJson": "{\"Tipo\": \"ELC premezclado\", \"Volumen\": \"9.5 L\", \"Color\": \"Rojo\", \"Vida útil\": \"6 años\"}",
+      "lastUpdated": "2026-11-04T15:20:00.000Z",
+      "sortOrder": 23
+    },
+    {
+      "id": "prod-024",
+      "sku": "INV-REF-012",
+      "barcode": "7501000000040",
+      "name": "Acondicionador de refrigerante Donaldson DCA4 0.95 L",
+      "nameEn": "Donaldson DCA4 Coolant Conditioner 0.95 L",
+      "description": "Aditivo suplementario que repone inhibidores en sistemas de enfriamiento diésel. Una unidad por cada 15 litros de refrigerante.",
+      "descriptionEn": "Supplemental additive that replenishes inhibitors in diesel cooling systems. One unit per 15 liters of coolant.",
+      "categoryId": "refrigerantes",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-1",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/refrigerantes.png"
+      ],
+      "price": {
+        "amount": 14.6,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 9
+      },
+      "compatibleVehicles": [
+        "Cummins QSB 6.7",
+        "Caterpillar 320D",
+        "Generador Onan 12 kW"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Aditivo SCA\", \"Volumen\": \"0.95 L\", \"Dosis\": \"1 unidad por 15 L\", \"Compatibilidad\": \"Etilenglicol\"}",
+      "lastUpdated": "2026-08-12T09:15:00.000Z",
+      "sortOrder": 24
+    },
+    {
+      "id": "prod-025",
+      "sku": "INV-ELE-001",
+      "barcode": "7501000000041",
+      "name": "Alternador Bosch 24 V 80 A para maquinaria pesada",
+      "nameEn": "Bosch 24 V 80 A Alternator for Heavy Machinery",
+      "description": "Alternador de 24 voltios y 80 amperios con regulador integrado. Suministra carga estable a excavadoras y cargadores con alto consumo eléctrico.",
+      "descriptionEn": "24-volt, 80-amp alternator with integrated regulator. Delivers stable charging for excavators and loaders with high electrical demand.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 385.0,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 12
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Komatsu PC200-8",
+        "Cummins QSB 6.7"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"24 V\", \"Amperaje\": \"80 A\", \"Potencia\": \"1.9 kW\", \"Peso\": \"7.4 kg\"}",
+      "lastUpdated": "2026-10-14T13:10:00.000Z",
+      "sortOrder": 25
+    },
+    {
+      "id": "prod-026",
+      "sku": "INV-ELE-002",
+      "barcode": "7501000000042",
+      "name": "Arrancador Bosch 24 V 4.5 kW de 11 dientes",
+      "nameEn": "Bosch 24 V 4.5 kW Starter with 11 Teeth",
+      "description": "Motor de arranque de 24 voltios para motores diésel de hasta 9 litros. Piñón de 11 dientes y rotación horaria.",
+      "descriptionEn": "24-volt starter motor for diesel engines up to 9 liters. 11-tooth pinion with clockwise rotation.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 465.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Doosan DX225LC",
+        "JCB JS220"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"24 V\", \"Potencia\": \"4.5 kW\", \"Dientes\": \"11\", \"Rotación\": \"Horaria\"}",
+      "lastUpdated": "2026-12-02T17:05:00.000Z",
+      "sortOrder": 26
+    },
+    {
+      "id": "prod-027",
+      "sku": "INV-ELE-003",
+      "barcode": "7501000000043",
+      "name": "Batería Bosch S4 HD 12 V 100 Ah",
+      "nameEn": "Bosch S4 HD 12 V 100 Ah Battery",
+      "description": "Batería de plomo-ácido de ciclo profundo ligero para camiones y equipos de obra. 800 amperios de arranque en frío y tapas selladas.",
+      "descriptionEn": "Lead-acid battery for trucks and construction equipment. 800 cold-cranking amps with sealed covers.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-1",
+        "app-2",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 168.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 24
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Generador Onan 12 kW",
+        "Caterpillar 320D"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Capacidad\": \"100 Ah\", \"CCA\": \"800 A\", \"Tecnología\": \"Plomo-ácido\"}",
+      "lastUpdated": "2026-09-19T16:25:00.000Z",
+      "sortOrder": 27
+    },
+    {
+      "id": "prod-028",
+      "sku": "INV-ELE-004",
+      "barcode": "7501000000044",
+      "name": "Batería Bosch S6 AGM 12 V 70 Ah",
+      "nameEn": "Bosch S6 AGM 12 V 70 Ah Battery",
+      "description": "Batería AGM de alta ciclabilidad para vehículos con sistemas start-stop. Resistente a vibraciones y libre de mantenimiento.",
+      "descriptionEn": "High-cycling AGM battery for start-stop vehicles. Vibration resistant and maintenance free.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-4",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 210.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 3
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.4",
+        "Ford Ranger 3.2",
+        "Chevrolet NPR 2.8"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Capacidad\": \"70 Ah\", \"CCA\": \"760 A\", \"Tecnología\": \"AGM\"}",
+      "lastUpdated": "2026-11-13T09:45:00.000Z",
+      "sortOrder": 28
+    },
+    {
+      "id": "prod-029",
+      "sku": "INV-ELE-005",
+      "barcode": "7501000000045",
+      "name": "Sensor de presión de aceite Bosch 0 261 230 242",
+      "nameEn": "Bosch 0 261 230 242 Oil Pressure Sensor",
+      "description": "Sensor analógico de presión de aceite con conexión M12 x 1.5. Entrega señal estable al tablero y a la unidad de control del motor.",
+      "descriptionEn": "Analog oil pressure sensor with M12 x 1.5 thread. Provides a stable signal to the dashboard and engine control unit.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-1",
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 48.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 40
+      },
+      "compatibleVehicles": [
+        "Cummins QSB 6.7",
+        "Toyota Hilux 2.4",
+        "Nissan Frontier 2.5"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"5 V\", \"Rango\": \"0-10 bar\", \"Conexión\": \"M12 x 1.5\", \"Señal\": \"Analógica\"}",
+      "lastUpdated": "2026-08-27T14:40:00.000Z",
+      "sortOrder": 29
+    },
+    {
+      "id": "prod-030",
+      "sku": "INV-ELE-006",
+      "barcode": "7501000000046",
+      "name": "Relé de potencia Bosch 12 V 40 A",
+      "nameEn": "Bosch 12 V 40 A Power Relay",
+      "description": "Relé electromecánico de cinco terminales para circuitos de alumbrado y arranque. Bobina de 12 voltios y contactos de 40 amperios.",
+      "descriptionEn": "Five-terminal electromechanical relay for lighting and starting circuits. 12-volt coil with 40-amp contacts.",
+      "categoryId": "sistema-electrico",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-4",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 12.75,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 150
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Toyota Hilux 2.4",
+        "Generador Onan 12 kW"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Amperaje\": \"40 A\", \"Terminales\": \"5\", \"Tipo\": \"SPDT\"}",
+      "lastUpdated": "2026-10-23T10:35:00.000Z",
+      "sortOrder": 30
+    },
+    {
+      "id": "prod-031",
+      "sku": "INV-ELE-007",
+      "barcode": "7501000000047",
+      "name": "Alternador Caterpillar 24 V 95 A remanufacturado",
+      "nameEn": "Caterpillar 24 V 95 A Remanufactured Alternator",
+      "description": "Alternador remanufacturado con componentes Cat originales y banco de pruebas de 24 voltios. Garantía de 12 meses.",
+      "descriptionEn": "Remanufactured alternator with genuine Cat components and 24-volt test bench validation. 12-month warranty.",
+      "categoryId": "sistema-electrico",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 420.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 2
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Caterpillar 950H",
+        "Caterpillar 320D"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"24 V\", \"Amperaje\": \"95 A\", \"Condición\": \"Remanufacturado\", \"Garantía\": \"12 meses\"}",
+      "lastUpdated": "2026-12-11T10:00:00.000Z",
+      "sortOrder": 31
+    },
+    {
+      "id": "prod-032",
+      "sku": "INV-ELE-008",
+      "barcode": "7501000000048",
+      "name": "Arrancador Caterpillar 24 V 7.5 kW",
+      "nameEn": "Caterpillar 24 V 7.5 kW Starter",
+      "description": "Motor de arranque de alto torque para motores diésel de maquinaria pesada. Piñón de 12 dientes y embrague de rodillo.",
+      "descriptionEn": "High-torque starter motor for heavy equipment diesel engines. 12-tooth pinion with roller clutch.",
+      "categoryId": "sistema-electrico",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 480.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 950H",
+        "Caterpillar 336D",
+        "Generador Caterpillar C9"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"24 V\", \"Potencia\": \"7.5 kW\", \"Dientes\": \"12\", \"Peso\": \"21 kg\"}",
+      "lastUpdated": "2026-10-02T08:50:00.000Z",
+      "sortOrder": 32
+    },
+    {
+      "id": "prod-033",
+      "sku": "INV-ELE-009",
+      "barcode": "7501000000049",
+      "name": "Batería Caterpillar 12 V 1000 CCA",
+      "nameEn": "Caterpillar 12 V 1000 CCA Battery",
+      "description": "Batería de arranque de servicio pesado con rejillas reforzadas. Diseñada para soportar vibración continua en obra.",
+      "descriptionEn": "Heavy-duty starting battery with reinforced grids. Built to withstand continuous jobsite vibration.",
+      "categoryId": "sistema-electrico",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 195.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 18
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 950H",
+        "Generador Caterpillar C9"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"CCA\": \"1000 A\", \"Capacidad\": \"115 Ah\", \"Tecnología\": \"Plomo-ácido\"}",
+      "lastUpdated": "2026-11-24T12:30:00.000Z",
+      "sortOrder": 33
+    },
+    {
+      "id": "prod-034",
+      "sku": "INV-ELE-010",
+      "barcode": "7501000000050",
+      "name": "Sensor de posición del árbol de levas Cummins",
+      "nameEn": "Cummins Camshaft Position Sensor",
+      "description": "Sensor inductivo de posición para motores Cummins ISX, QSB y QSL. Conector de tres pines y cuerpo sellado contra polvo y aceite.",
+      "descriptionEn": "Inductive position sensor for Cummins ISX, QSB and QSL engines. Three-pin connector with a body sealed against dust and oil.",
+      "categoryId": "sistema-electrico",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 78.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "outOfStock",
+        "quantity": null
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSB 6.7",
+        "Cummins QSL 9"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Conexión\": \"3 pines\", \"Resistencia\": \"1.2 kOhm\", \"Material\": \"Nylon reforzado\"}",
+      "lastUpdated": "2026-09-08T11:05:00.000Z",
+      "sortOrder": 34
+    },
+    {
+      "id": "prod-035",
+      "sku": "INV-ELE-011",
+      "barcode": "7501000000051",
+      "name": "Arrancador Cummins 12 V 2.8 kW para generador",
+      "nameEn": "Cummins 12 V 2.8 kW Generator Starter",
+      "description": "Motor de arranque compacto para grupos electrógenos Cummins y Onan. Piñón de 10 dientes y solenoide integrado.",
+      "descriptionEn": "Compact starter motor for Cummins and Onan generator sets. 10-tooth pinion with integrated solenoid.",
+      "categoryId": "sistema-electrico",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-2",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 245.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 11
+      },
+      "compatibleVehicles": [
+        "Generador Cummins C100 D6",
+        "Generador Onan 12 kW",
+        "Cummins QSB 6.7"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Potencia\": \"2.8 kW\", \"Dientes\": \"10\", \"Uso\": \"Generador\"}",
+      "lastUpdated": "2026-11-04T15:20:00.000Z",
+      "sortOrder": 35
+    },
+    {
+      "id": "prod-036",
+      "sku": "INV-ELE-012",
+      "barcode": "7501000000052",
+      "name": "Bomba eléctrica de cebado Fleetguard 12 V",
+      "nameEn": "Fleetguard 12 V Electric Priming Pump",
+      "description": "Bomba de cebado eléctrica para purgar el circuito de combustible tras el cambio de filtros. Caudal de 45 litros por hora y conexión de 1/2 NPT.",
+      "descriptionEn": "Electric priming pump to purge the fuel circuit after filter changes. 45 liters-per-hour flow with 1/2 NPT connection.",
+      "categoryId": "sistema-electrico",
+      "brandId": "fleetguard",
+      "applicationIds": [
+        "app-1",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/electrico.png"
+      ],
+      "price": {
+        "amount": 132.5,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 4
+      },
+      "compatibleVehicles": [
+        "Cummins QSL 9",
+        "Caterpillar 320D",
+        "Generador Cummins C150 D6"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Caudal\": \"45 L/h\", \"Presión\": \"0.3 bar\", \"Conexión\": \"1/2 NPT\"}",
+      "lastUpdated": "2026-08-12T09:15:00.000Z",
+      "sortOrder": 36
+    },
+    {
+      "id": "prod-037",
+      "sku": "INV-MAN-001",
+      "barcode": "7501000000053",
+      "name": "Grasa Valvoline Cerulean NLGI 2 cartucho 400 g",
+      "nameEn": "Valvoline Cerulean NLGI 2 Grease Cartridge 400 g",
+      "description": "Grasa de litio azul para rodamientos y pasadores de maquinaria. Resistente al lavado por agua y estable hasta 120 grados.",
+      "descriptionEn": "Blue lithium grease for machinery bearings and pins. Water-washout resistant and stable up to 120 degrees.",
+      "categoryId": "mantenimiento",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-3",
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/lubricantes.png"
+      ],
+      "price": {
+        "amount": 11.9,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 180
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Komatsu PC200-8",
+        "Toyota Hilux 2.4"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Grasa de litio\", \"Grado\": \"NLGI 2\", \"Peso\": \"400 g\", \"Temperatura\": \"-30 a 120 °C\"}",
+      "lastUpdated": "2026-10-14T13:10:00.000Z",
+      "sortOrder": 37
+    },
+    {
+      "id": "prod-038",
+      "sku": "INV-MAN-002",
+      "barcode": "7501000000054",
+      "name": "Grasa Valvoline Multi-Purpose NLGI 2 balde 15 kg",
+      "nameEn": "Valvoline Multi-Purpose NLGI 2 Grease Pail 15 kg",
+      "description": "Grasa multipropósito en balde para engrase centralizado de flotas. Excelente adherencia y resistencia a la oxidación.",
+      "descriptionEn": "Multi-purpose pail grease for fleet centralized lubrication. Excellent adhesion and oxidation resistance.",
+      "categoryId": "mantenimiento",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/lubricantes.png"
+      ],
+      "price": {
+        "amount": 128.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Caterpillar 336D",
+        "Volvo EC210B",
+        "Doosan DX225LC"
+      ],
+      "specificationsJson": "{\"Tipo\": \"Grasa multipropósito\", \"Grado\": \"NLGI 2\", \"Peso\": \"15 kg\", \"Base\": \"Litio\"}",
+      "lastUpdated": "2026-12-02T17:05:00.000Z",
+      "sortOrder": 38
+    },
+    {
+      "id": "prod-039",
+      "sku": "INV-MAN-003",
+      "barcode": "7501000000055",
+      "name": "Aceite Valvoline Premium Blue 15W-40 18.9 L",
+      "nameEn": "Valvoline Premium Blue 15W-40 18.9 L",
+      "description": "Aceite mineral para motores diésel de servicio pesado con norma API CK-4. Controla el desgaste y la formación de lodos en flotas.",
+      "descriptionEn": "Mineral oil for heavy-duty diesel engines with API CK-4 rating. Controls wear and sludge formation in fleets.",
+      "categoryId": "mantenimiento",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-1",
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/lubricantes.png"
+      ],
+      "price": {
+        "amount": 96.5,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 30
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSX 15",
+        "Caterpillar 320D"
+      ],
+      "specificationsJson": "{\"Viscosidad\": \"15W-40\", \"Volumen\": \"18.9 L\", \"API\": \"CK-4\", \"Base\": \"Mineral\"}",
+      "lastUpdated": "2026-09-19T16:25:00.000Z",
+      "sortOrder": 39
+    },
+    {
+      "id": "prod-040",
+      "sku": "INV-MAN-004",
+      "barcode": "7501000000056",
+      "name": "Aceite Valvoline MaxLife 10W-30 5 L",
+      "nameEn": "Valvoline MaxLife 10W-30 5 L",
+      "description": "Aceite sintético de alto kilometraje que reduce fugas y consumo en motores desgastados. Ideal para pick-ups y utilitarios.",
+      "descriptionEn": "High-mileage synthetic oil that reduces leaks and consumption in worn engines. Ideal for pick-ups and utility vehicles.",
+      "categoryId": "mantenimiento",
+      "brandId": "valvoline",
+      "applicationIds": [
+        "app-4"
+      ],
+      "imageUrls": [
+        "assets/images/products/lubricantes.png"
+      ],
+      "price": {
+        "amount": 42.3,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 6
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.7",
+        "Nissan Frontier 2.5",
+        "Ford Ranger 3.2"
+      ],
+      "specificationsJson": "{\"Viscosidad\": \"10W-30\", \"Volumen\": \"5 L\", \"API\": \"SP\", \"Base\": \"Sintético\"}",
+      "lastUpdated": "2026-11-13T09:45:00.000Z",
+      "sortOrder": 40
+    },
+    {
+      "id": "prod-041",
+      "sku": "INV-MAN-005",
+      "barcode": "7501000000057",
+      "name": "Kit de mantenimiento Caterpillar 320D 500 horas",
+      "nameEn": "Caterpillar 320D 500-Hour Maintenance Kit",
+      "description": "Kit completo de servicio de 500 horas con filtros de aceite, combustible y aire más sellos de drenaje. Incluye guía de torque.",
+      "descriptionEn": "Complete 500-hour service kit with oil, fuel and air filters plus drain seals. Includes a torque guide.",
+      "categoryId": "mantenimiento",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/mantenimiento.png"
+      ],
+      "price": {
+        "amount": 289.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 15
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 320D2",
+        "Caterpillar 323D"
+      ],
+      "specificationsJson": "{\"Contenido\": \"7 piezas\", \"Intervalo\": \"500 h\", \"Incluye\": \"Filtros y sellos\", \"Material\": \"Mixto\"}",
+      "lastUpdated": "2026-08-27T14:40:00.000Z",
+      "sortOrder": 41
+    },
+    {
+      "id": "prod-042",
+      "sku": "INV-MAN-006",
+      "barcode": "7501000000058",
+      "name": "Correa de accesorios Caterpillar 7PK 2030",
+      "nameEn": "Caterpillar 7PK 2030 Serpentine Belt",
+      "description": "Correa acanalada de siete canales en EPDM para accesorios de motor diésel. Resistente al calor y al aceite.",
+      "descriptionEn": "Seven-rib EPDM serpentine belt for diesel engine accessories. Resistant to heat and oil.",
+      "categoryId": "mantenimiento",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 62.4,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 25
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 950H",
+        "Cummins QSB 6.7"
+      ],
+      "specificationsJson": "{\"Perfil\": \"7PK\", \"Longitud\": \"2030 mm\", \"Material\": \"EPDM\", \"Canales\": \"7\"}",
+      "lastUpdated": "2026-10-23T10:35:00.000Z",
+      "sortOrder": 42
+    },
+    {
+      "id": "prod-043",
+      "sku": "INV-MAN-007",
+      "barcode": "7501000000059",
+      "name": "Kit de sellos hidráulicos Caterpillar 63 mm",
+      "nameEn": "Caterpillar 63 mm Hydraulic Seal Kit",
+      "description": "Kit de sellos de poliuretano para cilindros hidráulicos de excavadora. Incluye rascador, sello de vástago y anillos guía.",
+      "descriptionEn": "Polyurethane seal kit for excavator hydraulic cylinders. Includes wiper, rod seal and guide rings.",
+      "categoryId": "mantenimiento",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/hidraulico.png"
+      ],
+      "price": {
+        "amount": 148.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "outOfStock",
+        "quantity": null
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Caterpillar 336D",
+        "Komatsu PC300-8"
+      ],
+      "specificationsJson": "{\"Material\": \"Poliuretano\", \"Diámetro\": \"63 mm\", \"Contenido\": \"5 piezas\", \"Presión\": \"350 bar\"}",
+      "lastUpdated": "2026-12-11T10:00:00.000Z",
+      "sortOrder": 43
+    },
+    {
+      "id": "prod-044",
+      "sku": "INV-MAN-008",
+      "barcode": "7501000000060",
+      "name": "Manguera hidráulica Caterpillar 3/4\" R2AT 2 m",
+      "nameEn": "Caterpillar 3/4\" R2AT Hydraulic Hose 2 m",
+      "description": "Manguera hidráulica de dos mallas de acero con terminales prensados. Norma SAE 100R2AT para presiones de hasta 215 bar.",
+      "descriptionEn": "Two-wire braid hydraulic hose with crimped fittings. SAE 100R2AT rated for pressures up to 215 bar.",
+      "categoryId": "mantenimiento",
+      "brandId": "caterpillar",
+      "applicationIds": [
+        "app-3"
+      ],
+      "imageUrls": [
+        "assets/images/products/hidraulico.png"
+      ],
+      "price": {
+        "amount": 84.6,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 22
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Volvo EC210B",
+        "JCB JS220"
+      ],
+      "specificationsJson": "{\"Diámetro\": \"3/4 pulg\", \"Longitud\": \"2 m\", \"Presión\": \"215 bar\", \"Norma\": \"SAE 100R2AT\"}",
+      "lastUpdated": "2026-10-02T08:50:00.000Z",
+      "sortOrder": 44
+    },
+    {
+      "id": "prod-045",
+      "sku": "INV-MAN-009",
+      "barcode": "7501000000061",
+      "name": "Kit de mantenimiento Cummins QSB 6.7 1000 horas",
+      "nameEn": "Cummins QSB 6.7 1000-Hour Maintenance Kit",
+      "description": "Kit de servicio mayor para motores QSB 6.7 con filtros, correa y sellos. Cubre el intervalo de 1000 horas en aplicaciones industriales.",
+      "descriptionEn": "Major service kit for QSB 6.7 engines with filters, belt and seals. Covers the 1000-hour interval in industrial applications.",
+      "categoryId": "mantenimiento",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-1",
+        "app-2"
+      ],
+      "imageUrls": [
+        "assets/images/products/mantenimiento.png"
+      ],
+      "price": {
+        "amount": 345.0,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "onOrder",
+        "quantity": 0
+      },
+      "compatibleVehicles": [
+        "Cummins QSB 6.7",
+        "Generador Cummins C150 D6",
+        "Hyundai R210LC-9"
+      ],
+      "specificationsJson": "{\"Contenido\": \"9 piezas\", \"Intervalo\": \"1000 h\", \"Incluye\": \"Filtros, correa y sellos\", \"Material\": \"Mixto\"}",
+      "lastUpdated": "2026-11-24T12:30:00.000Z",
+      "sortOrder": 45
+    },
+    {
+      "id": "prod-046",
+      "sku": "INV-MAN-010",
+      "barcode": "7501000000062",
+      "name": "Correa de ventilador Cummins 8PK 1290",
+      "nameEn": "Cummins 8PK 1290 Fan Belt",
+      "description": "Correa de ocho canales para ventilador y alternador de motores Cummins ISX y QSL. Compuesto de EPDM con cordón de poliéster.",
+      "descriptionEn": "Eight-rib belt for the fan and alternator on Cummins ISX and QSL engines. EPDM compound with polyester cord.",
+      "categoryId": "mantenimiento",
+      "brandId": "cummins",
+      "applicationIds": [
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 54.8,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "lowStock",
+        "quantity": 5
+      },
+      "compatibleVehicles": [
+        "Cummins ISX 15",
+        "Cummins QSL 9",
+        "Freightliner Cascadia 125"
+      ],
+      "specificationsJson": "{\"Perfil\": \"8PK\", \"Longitud\": \"1290 mm\", \"Material\": \"EPDM\", \"Canales\": \"8\"}",
+      "lastUpdated": "2026-09-08T11:05:00.000Z",
+      "sortOrder": 46
+    },
+    {
+      "id": "prod-047",
+      "sku": "INV-MAN-011",
+      "barcode": "7501000000063",
+      "name": "Kit de servicio Donaldson PowerCore",
+      "nameEn": "Donaldson PowerCore Service Kit",
+      "description": "Kit de servicio para filtros PowerCore con elemento, empaque y guía de instalación. Mantiene la eficiencia de filtración original.",
+      "descriptionEn": "Service kit for PowerCore filters with element, gasket and installation guide. Maintains original filtration efficiency.",
+      "categoryId": "mantenimiento",
+      "brandId": "donaldson",
+      "applicationIds": [
+        "app-3",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/mantenimiento.png"
+      ],
+      "price": {
+        "amount": 39.9,
+        "currency": "USD"
+      },
+      "hasDiscount": true,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 60
+      },
+      "compatibleVehicles": [
+        "Caterpillar 320D",
+        "Komatsu PC200-8",
+        "Doosan DX225LC"
+      ],
+      "specificationsJson": "{\"Contenido\": \"3 piezas\", \"Compatibilidad\": \"PowerCore PSD\", \"Material\": \"Poliuretano\", \"Intervalo\": \"500 h\"}",
+      "lastUpdated": "2026-11-04T15:20:00.000Z",
+      "sortOrder": 47
+    },
+    {
+      "id": "prod-048",
+      "sku": "INV-MAN-012",
+      "barcode": "7501000000064",
+      "name": "Bomba de agua Bosch para motor diésel 12 V",
+      "nameEn": "Bosch 12 V Diesel Engine Water Pump",
+      "description": "Bomba de agua con sello mecánico y rodamiento reforzado. Reemplazo directo en motores diésel de camioneta y equipo liviano.",
+      "descriptionEn": "Water pump with mechanical seal and reinforced bearing. Direct replacement for light-truck and utility diesel engines.",
+      "categoryId": "mantenimiento",
+      "brandId": "bosch",
+      "applicationIds": [
+        "app-4",
+        "app-1"
+      ],
+      "imageUrls": [
+        "assets/images/products/motor.png"
+      ],
+      "price": {
+        "amount": 89.9,
+        "currency": "USD"
+      },
+      "hasDiscount": false,
+      "stock": {
+        "statusName": "inStock",
+        "quantity": 16
+      },
+      "compatibleVehicles": [
+        "Toyota Hilux 2.4",
+        "Chevrolet NPR 2.8",
+        "Isuzu D-Max 2.5"
+      ],
+      "specificationsJson": "{\"Voltaje\": \"12 V\", \"Caudal\": \"120 L/min\", \"Material\": \"Aluminio\", \"Conexión\": \"M8\"}",
+      "lastUpdated": "2026-08-12T09:15:00.000Z",
+      "sortOrder": 48
+    }
+  ]
 }
