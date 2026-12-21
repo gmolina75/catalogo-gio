@@ -20,6 +20,13 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 - **Internacionalización** ES/EN con `flutter_localizations` y ARB.
 - **Tema claro/oscuro/automático** e idioma **persistidos** con
   `shared_preferences`.
+- **UI accesible y adaptable**: colores semánticos con contraste ≥ 4.5:1,
+  tipografía escalable sin desbordes en el grid, contraste y temas
+  comprobados con pruebas, encabezados y etiquetas semánticas, respeto a
+  movimiento reducido, controles con objetivos táctiles de 44–48 px y un
+  ancho máximo de contenido en escritorio.
+- **Carga web cuidada**: splash de marca en `web/index.html` que se retira en
+  el primer frame de Flutter, en lugar de una pantalla en blanco.
 - **Favoritos persistentes**: marca productos desde el listado, la búsqueda o
   la ficha y consúltalos en la pantalla de Favoritos.
 - **Búsqueda** con debounce por nombre, descripción, SKU, código de barras,
@@ -58,7 +65,7 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 | Comprobación | Resultado |
 |---|---|
 | `flutter analyze` | ✅ 0 issues |
-| `flutter test` | ✅ 104 pruebas |
+| `flutter test` | ✅ 110 pruebas |
 | `flutter build web --release` | ✅ |
 | `flutter build apk --debug` | ✅ (release requiere keystore, ver abajo) |
 
