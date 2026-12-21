@@ -1,6 +1,6 @@
-# Catálogo Digital Inverneg
+# Catálogo Digital Demo
 
-Aplicación Flutter de catálogo de productos para Inverneg (filtros, refrigerantes,
+Aplicación Flutter de catálogo de productos para Demo (filtros, refrigerantes,
 sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-first*.
 
 ## 📱 Características
@@ -36,7 +36,7 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 
 ## 🚀 Repositorios
 
-- **Código fuente (privado)**: https://github.com/gmolina75/catalogo-inverneg
+- **Código fuente (privado)**: https://github.com/gmolina75/catalogo-demo
 - **Build web (público)**: https://github.com/gmolina75/catalogo-gio
 - **Sitio**: https://catalogo.giancarlomolina.com
 

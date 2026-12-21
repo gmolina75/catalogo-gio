@@ -1,11 +1,11 @@
 {
-    "name": "Catálogo Inverneg",
-    "short_name": "Inverneg",
+    "name": "Catálogo Demo",
+    "short_name": "Demo",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#00A651",
     "theme_color": "#00A651",
-    "description": "Catálogo digital de productos Inverneg: filtros, refrigerantes, sistema eléctrico y mantenimiento.",
+    "description": "Catálogo digital de productos Demo: filtros, refrigerantes, sistema eléctrico y mantenimiento.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
