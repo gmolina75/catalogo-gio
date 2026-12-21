@@ -20,8 +20,19 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 - **Internacionalización** ES/EN con `flutter_localizations` y ARB.
 - **Tema claro/oscuro/automático** e idioma **persistidos** con
   `shared_preferences`.
-- **Búsqueda** con debounce por nombre/descripción/SKU/código de barras y
-  **escaneo** de códigos con `mobile_scanner` v5.
+- **Favoritos persistentes**: marca productos desde el listado, la búsqueda o
+  la ficha y consúltalos en la pantalla de Favoritos.
+- **Búsqueda** con debounce por nombre, descripción, SKU, código de barras,
+  **marca y categoría**, con historial de búsquedas recientes persistente.
+- **Orden y filtro**: ordena por relevancia, nombre o precio y filtra solo
+  productos disponibles en la lista de categoría y en la búsqueda.
+- **Ficha completa**: galería con transición Hero, oferta, unidades en stock,
+  especificaciones, compatibilidades y copia del código del producto.
+- **Contacto directo**: botones de WhatsApp y correo con mensaje prellenado
+  (producto y SKU) desde cada ficha.
+- **Escaneo** de códigos con `mobile_scanner` v5: abre directamente la ficha,
+  controla la linterna y evita lecturas duplicadas.
+- **Conteo real de productos** por categoría, calculado desde el catálogo.
 
 ## 🏗️ Tecnologías
 
@@ -33,6 +44,8 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 | Modelos | `json_annotation` + `json_serializable` |
 | Escaneo | `mobile_scanner` v5 |
 | Imágenes | `cached_network_image` + assets locales |
+| Contacto | `url_launcher` (WhatsApp y email) |
+| Ajustes y favoritos | `shared_preferences` |
 
 ## 🚀 Repositorios
 
@@ -45,7 +58,7 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 | Comprobación | Resultado |
 |---|---|
 | `flutter analyze` | ✅ 0 issues |
-| `flutter test` | ✅ 71 pruebas |
+| `flutter test` | ✅ 104 pruebas |
 | `flutter build web --release` | ✅ |
 | `flutter build apk --debug` | ✅ (release requiere keystore, ver abajo) |
 
@@ -111,6 +124,8 @@ puede llamar en cada arranque sin duplicar filas.
 - El catálogo web es de solo lectura y se recarga desde el seed en cada visita
   (no hay base de datos en el navegador).
 - El escáner necesita cámara real; en web depende del navegador y de HTTPS.
+- Los contactos usan el número de WhatsApp y el correo definidos en
+  `lib/core/constants/app_constants.dart`; son datos de demo.
 - Los datos son de demo; no hay integración con un backend/ERP.
 
 ## 📄 Licencia
