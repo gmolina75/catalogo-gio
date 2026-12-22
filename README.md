@@ -50,7 +50,7 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 | Persistencia | `sqflite` (móvil/escritorio), en memoria (web), `shared_preferences` (ajustes) |
 | Modelos | `json_annotation` + `json_serializable` |
 | Escaneo | `mobile_scanner` v5 |
-| Imágenes | `cached_network_image` + assets locales |
+| Imágenes | `Image.network` + ilustraciones locales |
 | Contacto | `url_launcher` (WhatsApp y email) |
 | Ajustes y favoritos | `shared_preferences` |
 
@@ -59,6 +59,11 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 - **Código fuente (privado)**: https://github.com/gmolina75/catalogo-demo
 - **Build web (público)**: https://github.com/gmolina75/catalogo-gio
 - **Sitio**: https://catalogo.giancarlomolina.com
+
+## 📐 Producto y diseño
+
+- [PRODUCT.md](PRODUCT.md): usuarios, propósito, capacidades y límites del producto.
+- [DESIGN.md](DESIGN.md): paleta semántica, tipografía, layout, componentes y reglas visuales.
 
 ## 📦 Estado
 
@@ -133,6 +138,8 @@ puede llamar en cada arranque sin duplicar filas.
 - El escáner necesita cámara real; en web depende del navegador y de HTTPS.
 - Los contactos usan el número de WhatsApp y el correo definidos en
   `lib/core/constants/app_constants.dart`; son datos de demo.
+- Las imágenes de producto son ilustraciones de categoría generadas y se
+  identifican como «Imagen ilustrativa» en la ficha; no son fotografías de producto.
 - Los datos son de demo; no hay integración con un backend/ERP.
 
 ## 📄 Licencia
