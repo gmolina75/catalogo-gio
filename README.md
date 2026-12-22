@@ -27,6 +27,10 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
   ancho máximo de contenido en escritorio.
 - **Carga web cuidada**: splash de marca en `web/index.html` que se retira en
   el primer frame de Flutter, en lugar de una pantalla en blanco.
+- **Arranque web optimizado**: `preconnect` a los CDN de Flutter y fuentes,
+  `preload` de `main.dart.js` y sin `cached_network_image`; el build
+  WebAssembly se probó y se descartó por cargar más y tardar más en el perfil
+  medido.
 - **Favoritos persistentes**: marca productos desde el listado, la búsqueda o
   la ficha y consúltalos en la pantalla de Favoritos.
 - **Búsqueda** con debounce por nombre, descripción, SKU, código de barras,
