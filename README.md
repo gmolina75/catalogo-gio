@@ -74,7 +74,7 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 | Comprobación | Resultado |
 |---|---|
 | `flutter analyze` | ✅ 0 issues |
-| `flutter test` | ✅ 110 pruebas |
+| `flutter test` | ✅ 112 pruebas |
 | `flutter build web --release` | ✅ |
 | `flutter build apk --debug` | ✅ (release requiere keystore, ver abajo) |
 
@@ -82,6 +82,17 @@ sistema eléctrico y mantenimiento), multiplataforma y con enfoque *offline-firs
 > `android/key.properties.example` a `android/key.properties` y complétalo. Sin
 > ese archivo el build de release usa la firma *debug* para que
 > `flutter run --release` siga funcionando.
+
+### Validación web
+
+- Lighthouse 13.9.1 sobre https://catalogo.giancarlomolina.com (Chrome headless):
+  móvil **71** (FCP/LCP 1.0 s, TBT 1.49 s, CLS 0) y escritorio **93**
+  (FCP/LCP 0.3 s, TBT 0.2 s, CLS 0).
+- Carga validada sin errores de consola en Chromium, **WebKit** (iPhone 13 y
+  escritorio) y **Firefox 162**; el árbol AX expone encabezados, imágenes y
+  botones con nombre.
+- Pendiente: dispositivos físicos Android/iOS, Safari real, TalkBack/VoiceOver
+  y flujo de permisos de cámara; el emulador Android de este host no es estable.
 
 ## 🧱 Estructura
 
